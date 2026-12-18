@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Compare a résumé with a role, inspect the evidence for each requirement and practice interview questions. Free local review without an account."
+    />
+    <title>RoleProof — Résumé evidence and interview practice</title>
+    <link rel="icon" href="/mark.svg" />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a class="brand" href="/"
+          ><img src="/mark.svg" width="34" height="34" alt="" />RoleProof</a
+        >
+        <div class="navlinks">
+          <button id="home">Workspace</button
+          ><button id="history">Saved <span id="savedCount">0</span></button
+          ><button id="guide">How it works</button>
+        </div>
+        <button class="mode" id="mode">
+          <i data-icon="shield"></i><span id="modeLabel">Local mode</span
+          ><i data-icon="down"></i>
+        </button>
+      </nav>
+    </header>
+    <main>
+      <section id="workspace">
+        <button hidden class="link" id="resumeReview">
+          ← Return to current review
+        </button>
+        <div class="hero">
+          <div>
+            <div class="eyebrow"><b></b> APPLICATION WORKSPACE</div>
+            <h1>What does your résumé <em>prove?</em></h1>
+            <p>
+              Match a job description to your experience. Check the evidence,
+              spot gaps and rehearse the questions that matter.
+            </p>
+            <button id="sample" class="sample">
+              <i data-icon="play"></i> Explore a sample review <span>→</span>
+            </button>
+          </div>
+          <div class="art" aria-hidden="true">
+            <svg viewBox="0 0 390 254" fill="none">
+              <defs>
+                <pattern
+                  id="dot"
+                  width="14"
+                  height="14"
+                  patternUnits="userSpaceOnUse"
+                >
+                  <circle cx="2" cy="2" r="1" fill="#7c83ec" opacity=".32" />
+                </pattern>
+                <linearGradient id="card" x2=".9" y2="1">
+                  <stop stop-color="white" />
+                  <stop offset="1" stop-color="#f1f2ff" />
+                </linearGradient>
+                <filter id="ds" x="-50%" y="-50%" width="210%" height="210%">
+                  <feDropShadow
+                    dx="0"
+                    dy="9"
+                    stdDeviation="9"
+                    flood-color="#2d299a"
+                    flood-opacity=".17"
+                  />
+                </filter>
+              </defs>
+              <rect x="0" y="0" width="390" height="254" fill="url(#dot)" />
+              <g stroke="#a2a9ff">
+                <ellipse
+                  cx="195"
+                  cy="130"
+                  rx="173"
+                  ry="73"
+                  transform="rotate(-21 195 130)"
+                />
+                <ellipse
+                  cx="195"
+                  cy="130"
+                  rx="173"
+                  ry="73"
+                  opacity=".5"
+                  transform="rotate(18 195 130)"
+                  stroke-dasharray="5 5"
+                />
+              </g>
+              <g
+                transform="translate(78 41) rotate(-11 65 80)"
+                filter="url(#ds)"
+              >
+                <rect
+                  width="133"
+                  height="172"
+                  rx="14"
+                  fill="url(#card)"
+                  stroke="#c3caff"
+                />
+                <circle cx="33" cy="35" r="15" fill="#dbe0ff" />
+                <circle cx="33" cy="31" r="5" fill="#6d7ff4" />
+                <path d="M24 44q9-16 18 0" fill="#6d7ff4" />
+                <path
+                  d="M59 30h48M59 40h29M19 67h94M19 80h74M19 113h83M19 128h70M19 143h92"
+                  stroke="#c3cbf6"
+                  stroke-width="5"
+                  stroke-linecap="round"
+                />
+                <rect
+                  x="16"
+                  y="88"
+                  width="97"
+                  height="14"
+                  rx="4"
+                  fill="#a2efd9"
+                />
+              </g>
+              <g
+                transform="translate(183 38) rotate(10 65 85)"
+                filter="url(#ds)"
+              >
+                <rect width="136" height="170" rx="14" fill="#4056df" />
+                <path
+                  d="M20 27h62"
+                  stroke="white"
+                  stroke-width="7"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M20 43h94"
+                  stroke="#788bf7"
+                  stroke-width="4"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M47 69h64M47 99h49M47 129h60"
+                  stroke="#e1e5ff"
+                  stroke-width="6"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M19 66l6 6 11-12M19 96l6 6 11-12"
+                  stroke="#9ef5d2"
+                  stroke-width="4"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <circle
+                  cx="27"
+                  cy="128"
+                  r="7"
+                  stroke="#abb8ff"
+                  stroke-width="3"
+                />
+              </g>
+              <g filter="url(#ds)">
+                <circle cx="169" cy="146" r="35" fill="#fff" />
+                <circle cx="169" cy="146" r="26" fill="#d3fae9" />
+                <path
+                  d="M156 145l10 10 17-20"
+                  stroke="#007c63"
+                  stroke-width="6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </g>
+              <path
+                d="M53 72v26m-13-13h26M331 165v20m-10-10h20"
+                stroke="#6977de"
+                stroke-width="3"
+              />
+              <circle cx="323" cy="45" r="5" fill="#5acda6" />
+            </svg>
+          </div>
+        </div>
+        <div class="inputs">
+          <article>
+            <div class="row">
+              <h2>
+                <i data-icon="file"></i><label for="resume">Your résumé</label>
+              </h2>
+              <button class="link" id="upload">
+                <i data-icon="upload"></i> Import file
+              </button>
+            </div>
+            <input
+              type="file"
+              id="file"
+              hidden
+              accept=".pdf,.txt,.md"
+            /><textarea
+              id="resume"
+              maxlength="12000"
+              placeholder="Paste your résumé here, or import a PDF or text file. Include projects and accomplishments."
+            ></textarea>
+            <div class="row foot">
+              <span id="filename">PDF, TXT or MD · 5 MB max</span
+              ><span id="rCount">0 / 12,000</span>
+            </div>
+          </article>
+          <article>
+            <div class="row">
+              <h2>
+                <i data-icon="case"></i><label for="job">Job description</label>
+              </h2>
+              <button class="link" id="paste">
+                <i data-icon="paste"></i> Paste
+              </button>
+            </div>
+            <textarea
+              id="job"
+              maxlength="8000"
+              placeholder="Paste the role’s responsibilities, qualifications and preferred skills. Include the exact wording."
+            ></textarea>
+            <div class="row foot">
+              <span>One role at a time</span><span id="jCount">0 / 8,000</span>
+            </div>
+          </article>
+        </div>
+        <div class="actions">
+          <div class="muted">
+            <i data-icon="lock"></i
+            ><span id="privacy"
+              >Local analysis keeps both documents in this browser.</span
+            >
+          </div>
+          <div>
+            <button id="reset" class="plain">Clear</button
+            ><button id="run" class="primary">
+              Review documents <span>→</span>
+            </button>
+          </div>
+        </div>
+        <div id="progress" role="status" hidden>
+          <div class="spinner"></div>
+          <div>
+            <b>Review in progress</b>
+            <p id="progressText">
+              Checking evidence and preparing interview questions…
+            </p>
+          </div>
+          <button id="cancel">Stop waiting</button>
+        </div>
+      </section>
+      <section id="report" hidden>
+        <div class="row tools">
+          <button id="back" class="link">← Edit inputs</button>
+          <div>
+            <button id="save" class="secondary">
+              <i data-icon="bookmark"></i> Save
+            </button>
+            <button id="export" class="primary">
+              <i data-icon="download"></i> Export
+            </button>
+          </div>
+        </div>
+        <div class="reportHead">
+          <div>
+            <div class="eyebrow" id="runLabel"></div>
+            <h1>Evidence review</h1>
+            <p id="interpret"></p>
+          </div>
+          <div id="summary"></div>
+        </div>
+        <div id="tabs">
+          <button data-tab="evidence">Evidence</button
+          ><button data-tab="practice">Interview practice</button
+          ><button data-tab="notes">Action plan</button
+          ><button data-tab="trace">Run details</button>
+        </div>
+        <div id="panel"></div>
+      </section>
+      <section id="saved" hidden>
+        <div class="row">
+          <h1>Saved reviews</h1>
+          <button id="new" class="primary">New review +</button>
+        </div>
+        <p>
+          Stored on this device only. Remove entries when using a shared
+          browser.
+        </p>
+        <div id="list"></div>
+      </section>
+      <div id="notice" role="alert" hidden></div>
+    </main>
+    <footer>
+      <span
+        >RoleProof &nbsp; / &nbsp; Built by
+        <a href="https://ishitark.github.io/portfolio/">Rajkumar Mall</a></span
+      ><a href="https://github.com/ishitark/roleproof">Source code ↗</a
+      ><button id="policy">Privacy &amp; limitations</button>
+    </footer>
+    <dialog id="modal">
+      <div class="row">
+        <h2 id="modalTitle"></h2>
+        <button id="close" aria-label="Close dialog">×</button>
+      </div>
+      <div id="body"></div>
+    </dialog>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

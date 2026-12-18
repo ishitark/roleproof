@@ -1,0 +1,98 @@
+{
+  "rows": [
+    {
+      "flags": [],
+      "requirement": "Build production Python APIs using FastAPI.",
+      "evidence": "Built Python and FastAPI services for a product search engine serving 18,000 queries per day.",
+      "status": "direct",
+      "jobId": 1,
+      "resumeId": 1
+    },
+    {
+      "flags": [],
+      "requirement": "Train and evaluate ranking models using scikit-learn.",
+      "evidence": "Trained a gradient boosting ranker with scikit-learn and improved NDCG by 8% on a held-out dataset.",
+      "status": "direct",
+      "jobId": 2,
+      "resumeId": 2
+    },
+    {
+      "flags": [],
+      "requirement": "Write SQL for data quality checks.",
+      "evidence": "Wrote SQL queries for daily data validation in PostgreSQL.",
+      "status": "direct",
+      "jobId": 3,
+      "resumeId": 3
+    },
+    {
+      "flags": [
+        "kubernetes"
+      ],
+      "requirement": "Deploy Docker containers to Kubernetes clusters.",
+      "evidence": "Packaged services with Docker and automated unit tests in GitHub Actions.",
+      "status": "partial",
+      "jobId": 4,
+      "resumeId": 4
+    },
+    {
+      "flags": [
+        "model drift"
+      ],
+      "requirement": "Monitor model drift and API latency in production.",
+      "evidence": "Added request logging and latency dashboards for the search API.",
+      "status": "partial",
+      "jobId": 5,
+      "resumeId": 5
+    },
+    {
+      "flags": [
+        "a/b"
+      ],
+      "requirement": "Design A/B tests with product teams.",
+      "evidence": "Partnered with product managers to design and analyze ranking experiments.",
+      "status": "partial",
+      "jobId": 6,
+      "resumeId": 6
+    },
+    {
+      "flags": [],
+      "requirement": "Implement semantic retrieval with vector databases.",
+      "evidence": "",
+      "status": "missing",
+      "jobId": 7,
+      "resumeId": null
+    }
+  ],
+  "practice": [
+    {
+      "row": 0,
+      "question": "Can you describe the architecture of the FastAPI services you built for the search engine and how you handled 18,000 daily queries?",
+      "exercise": "Simulate a high-concurrency scenario using a load-testing tool against a local FastAPI endpoint to identify performance bottlenecks."
+    },
+    {
+      "row": 3,
+      "question": "You have used Docker and GitHub Actions for automation; how would you extend this workflow to deploy those containers into a Kubernetes cluster?",
+      "exercise": "Create a basic Kubernetes deployment manifest for your existing Dockerized service and use Minikube to verify the pod lifecycle."
+    },
+    {
+      "row": 6,
+      "question": "How would you approach implementing semantic retrieval using a vector database for a search application?",
+      "exercise": "Build a prototype using ChromaDB or FAISS to index 100 text snippets and measure the retrieval accuracy of a k-nearest neighbors search against a keyword-based baseline."
+    }
+  ],
+  "trace": [
+    {
+      "stage": "Evidence analyst",
+      "provider": "gemini",
+      "model": "gemini-3.1-flash-lite",
+      "ok": true
+    },
+    {
+      "stage": "Interview coach",
+      "provider": "flash",
+      "model": "gemini-3-flash-preview",
+      "ok": true
+    }
+  ],
+  "duration": 12.0
+}

@@ -1,0 +1,4 @@
+{
+  "resume": "Maya Chen · Machine Learning Engineer\nBuilt Python and FastAPI services for a product search engine serving 18,000 queries per day.\nTrained a gradient boosting ranker with scikit-learn and improved NDCG by 8% on a held-out dataset.\nWrote SQL queries for daily data validation in PostgreSQL.\nPackaged services with Docker and automated unit tests in GitHub Actions.\nAdded request logging and latency dashboards for the search API.\nPartnered with product managers to design and analyze ranking experiments.",
+  "job": "Machine Learning Engineer · Search\nBuild production Python APIs using FastAPI.\nTrain and evaluate ranking models using scikit-learn.\nWrite SQL for data quality checks.\nDeploy Docker containers to Kubernetes clusters.\nMonitor model drift and API latency in production.\nDesign A/B tests with product teams.\nImplement semantic retrieval with vector databases."
+}
